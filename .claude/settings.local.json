@@ -1,0 +1,8 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://opencode.ai/zen",
+    "ANTHROPIC_MODEL": "minimax-m2.5-free",
+    "ANTHROPIC_API_KEY": "sk-70Uc5IZaSFF1QpqeoyZa7RgqH2cDsXMUA4RZLRtBTuCgj4S2bJpXc6x6ALwCP1LV",
+    "ENABLE_TOOL_SEARCH": "true"
+  }
+}
